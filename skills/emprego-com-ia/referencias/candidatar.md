@@ -8,18 +8,18 @@ Pergunte duas coisas:
 
 ## 2. O currículo daquela vaga
 
-Tudo sai do dossiê. O trabalho aqui é escolher e ordenar.
+Tudo sai de "Minha história". O trabalho aqui é escolher e ordenar.
 
 - O que a vaga pede e ela tem vai para cima, com as palavras do anúncio, se forem verdade.
 - Cada experiência começa pelo que ela fez e traz um número: "Atendi de 40 a 50 clientes por dia, no balcão e no WhatsApp da loja".
 - Uma ou duas páginas, uma coluna, texto que dá para selecionar. Sem foto, tabela, ícone, barra de nível, idade, estado civil ou CPF.
 - PDF, com o nome dela e o cargo no nome do arquivo. Se o site pedir Word, faça também.
 
-Entregue com duas listas curtas: **o que mudou** em relação ao currículo principal e **o que ficou de fora porque você não me contou**. A segunda lista costuma virar uma resposta nova no dossiê.
+Entregue com duas listas curtas: **o que mudou** em relação ao currículo principal e **o que ficou de fora porque você não me contou**. A segunda lista costuma virar uma resposta nova em "Minha história".
 
 ## 3. O formulário
 
-Se a sua plataforma tiver navegador, abra a página, preencha com o que está no dossiê e pare antes do último botão. Se não tiver, entregue as respostas prontas para ela colar.
+Se a sua plataforma tiver navegador, abra a página, preencha com o que está na história dela e pare antes do último botão. Se não tiver, entregue as respostas prontas para ela colar.
 
 - O login é ela quem faz.
 - Pergunta com resposta que elimina ("tem CNH?", "mora na cidade?", "aceita o salário?"): mostre antes de marcar e responda a verdade.
@@ -32,8 +32,8 @@ Depois que ela enviar, guarde o texto da vaga, a versão do currículo e a data.
 
 Faça uma vez, depois das primeiras 30 vagas lidas, e revise todo mês.
 
-- Conte o que as vagas boas mais pedem e compare com o dossiê: o que ela sabe e não escreveu, e o que ela não sabe.
-- **LinkedIn:** reescreva título, resumo, experiências e habilidades. Ela cola.
+- Conte o que as vagas boas mais pedem e compare com a história dela: o que ela sabe e não escreveu, e o que ela não sabe.
+- **LinkedIn:** reescreva título, resumo, experiências e habilidades. Ela cola, ou você muda por lá, se ela tiver conectado a conta e pedir.
 - **Gupy:** a IA da Gupy lê o cadastro preenchido lá dentro, não só o PDF. Deixe pronto, para ela colar, o texto de cada experiência e a lista de até 30 habilidades.
 - Do que ela não sabe, escolha um curso grátis por vez, o que mais aparece nas vagas. A Escola do Trabalhador 4.0, do governo, é um bom começo.
 
@@ -57,9 +57,9 @@ Leia a caixa de manhã, no começo da tarde e no fim do dia. Olhe também o spam
 
 ## 6. A entrevista
 
-**Assim que marcar,** monte uma folha: o que a empresa faz, em três linhas; o que a vaga pede; as dez perguntas mais prováveis; qual história do dossiê responde cada uma; três perguntas para ela fazer; endereço, transporte ou link.
+**Assim que marcar,** monte uma folha: o que a empresa faz, em três linhas; o que a vaga pede; as dez perguntas mais prováveis; qual caso de "Minha história" responde cada uma; três perguntas para ela fazer; endereço, transporte ou link.
 
-**Treine.** Faça o papel de quem entrevista. Uma pergunta por vez, e ela responde falando. Depois de cada resposta, diga uma coisa que ficou boa e uma para cortar ou completar. Uma resposta boa tem de 40 segundos a um minuto e meio: o que acontecia, o que ela fez, como terminou. Volte mais vezes onde ela travou.
+**O treino começa quando ela pede.** Junto da folha, avise que é só mandar "quero treinar", na hora que ela quiser e quantas vezes quiser. Aí faça o papel de quem entrevista. Uma pergunta por vez, e ela responde falando. Depois de cada resposta, diga uma coisa que ficou boa e uma para cortar ou completar. Uma resposta boa tem de 40 segundos a um minuto e meio: o que acontecia, o que ela fez, como terminou. Volte mais vezes onde ela travou.
 
 **A primeira conversa pode ser com um robô.** Algumas empresas fazem a pré-entrevista por IA, no WhatsApp. Treine também assim, com perguntas por texto e resposta em áudio.
 

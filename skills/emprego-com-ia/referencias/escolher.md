@@ -64,14 +64,14 @@ Os pesos são fixos e seguem o que a Gupy publica como critério para ordenar ca
 
 | Item | Peso | Quanto vale |
 |---|---|---|
-| Requisitos obrigatórios | 40 | a parte deles que o dossiê prova: 3 de 4 vale 0,75 |
+| Requisitos obrigatórios | 40 | a parte deles que a história dela prova: 3 de 4 vale 0,75 |
 | Experiência parecida | 25 | 1 se já fez o mesmo; 0,5 se fez parte disso em outro cargo; 0 se não |
 | Ferramentas e habilidades | 15 | das que aparecem nos requisitos e nos diferenciais, a parte que ela tem; 1 se não pedem nenhuma |
 | Formação e cursos | 10 | 1 se tem ou se não pedem; 0,5 se está cursando ou se é só diferencial; 0 se pedem e ela não tem |
 | Idioma | 5 | 1 se atende ou se não pedem; 0 se não |
 | Alguém de dentro | 5 | 1 se já trabalhou lá ou tem quem indique; 0 se não |
 
-**O que conta como requisito obrigatório:** só o que dá para conferir no dossiê, inclusive formação, ferramenta e idioma quando o anúncio exige. Qualidade pessoal ("proativo", "boa comunicação") não conta, porque todo mundo diz que tem.
+**O que conta como requisito obrigatório:** só o que dá para conferir na história dela, inclusive formação, ferramenta e idioma quando o anúncio exige. Qualidade pessoal ("proativo", "boa comunicação") não conta, porque todo mundo diz que tem.
 
 ### Exemplo
 
@@ -81,7 +81,7 @@ Dos 4 requisitos obrigatórios ela tem 3 (30), já fez o mesmo trabalho (25), te
 
 ### Cuidados
 
-- Tire cada valor do anúncio e do dossiê. Faça a conta por fórmula ou código, nunca no olho.
+- Tire cada valor do anúncio e da história dela. Faça a conta por fórmula ou código, nunca no olho.
 - Guarde os valores de cada item, para a nota mudar sozinha quando ela mudar a ordem.
 - Idade, sexo, cor, foto, estado civil, bairro onde mora e nome da faculdade nunca entram.
 - Diga que a nota é de vocês, não da empresa.

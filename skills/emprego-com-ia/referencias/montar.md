@@ -1,11 +1,15 @@
 # Montar o que fica rodando
 
-Faça isto depois da primeira busca, quando ela já viu vaga boa. Conte em poucas linhas o que vai criar e quanto gasta por dia, se der para saber. Crie depois do OK, nesta ordem, e teste cada peça com ela olhando antes de passar para a próxima.
+Faça isto depois da primeira busca, quando ela já viu vaga boa. Conte em poucas linhas o que vai passar a acontecer e quanto gasta por dia, se der para saber, sem falar de agente, tabela ou rotina:
+
+> Quer que eu deixe isso funcionando sozinho? Toda manhã eu olho os sites de novo e te chamo com as melhores vagas. Anoto tudo o que já vi, para não te mostrar a mesma duas vezes. Fico de olho no seu e-mail e ponho na agenda o que tiver data. E no domingo a gente vê como foi a semana.
+
+Crie depois do OK, nesta ordem, e teste cada peça com ela olhando antes de passar para a próxima.
 
 | Peça | Para quê | Se a sua plataforma não tiver |
 |---|---|---|
 | Um agente só para isto | trabalha todo dia, também quando ela não está na conversa | siga nesta conversa, e ela cola o guia de novo nas próximas |
-| Dossiê e critérios salvos | tudo sai daqui | um documento que ela guarda e reenvia |
+| "Minha história" e "O que eu procuro" salvos | tudo sai daqui | um documento que ela guarda e reenvia |
 | Tabela de vagas | uma linha por vaga, da descoberta à resposta | uma planilha |
 | E-mail dela, só para ler | alerta de vaga e resposta de empresa | ela encaminha ou cola |
 | Agenda | teste, entrevista e prazo | você escreve o compromisso e ela salva |
@@ -19,7 +23,7 @@ A rotina acorda sem lembrar desta conversa nem deste link. Tudo de que ela preci
 
 - **O guia inteiro, com todas as partes**, como habilidade ou nas instruções. Copie o texto, sem resumir. Se ela tiver mandado o arquivo `emprego-com-ia.zip`, importe dele.
 - **Os critérios dela**, com a ordem do que pesa mais.
-- **Onde está o dossiê**, para ler quando precisar.
+- **Onde está "Minha história"**, para ler quando precisar.
 - **As ferramentas:** buscar e ler páginas, tabela, código, e-mail e agenda.
 
 ## A tabela
@@ -67,4 +71,5 @@ A conversa continua servindo para o que não cabe em botão: a entrevista do com
 - Crie o agente com Busca na web, Tabelas, Execução de código e Criar apps.
 - Deixe a rotina da manhã no nível Econômico.
 - Para o "quero", use a rotina que acorda quando a tabela muda.
+- No app, ligue o aviso de vaga nova para ela, com o título da vaga.
 - Para receber o aviso, ela instala a Onihub na tela de início do celular e liga as notificações.

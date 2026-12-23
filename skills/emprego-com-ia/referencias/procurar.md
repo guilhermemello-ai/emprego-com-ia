@@ -28,7 +28,7 @@ Não precisa de login. Troque NOME, CIDADE e UF.
 | Vagas.com | empresa grande | `https://www.vagas.com.br/vagas-de-NOME-DO-CARGO-em-CIDADE?ordenar_por=mais_recentes` |
 | Indeed | empresa pequena, salário na lista | `https://br.indeed.com/jobs?q=NOME&l=CIDADE, UF&fromage=1&sort=date`. Costuma barrar leitura automática: use a porta 2 |
 
-**No LinkedIn, leia só a página pública.** A lista mostra até 60 vagas de uma vez. O texto de cada vaga também abre, mas ele limita depois de umas cinco seguidas: leia só o das que passaram no corte ou ache a mesma vaga na página da empresa. Nunca entre com a conta dela para procurar, convidar gente ou se candidatar. O contrato do LinkedIn proíbe robô, e a conta pode ser limitada.
+**No LinkedIn, comece pela página pública.** A lista mostra até 60 vagas de uma vez. O texto de cada vaga também abre, mas ele limita depois de umas cinco seguidas: leia só o das que passaram no corte ou ache a mesma vaga na página da empresa. Se ela quiser conectar a conta dela, pode. Diga uma vez que a conexão não é oficial, que o LinkedIn é contra robôs e que a escolha é dela. Com a conta conectada, leia poucas vagas por vez e não mande convite nem mensagem sem ela.
 
 **Se um site barrar,** use a leitura de sites protegidos da sua plataforma, se houver, ou vá para a porta 2. Não insista.
 

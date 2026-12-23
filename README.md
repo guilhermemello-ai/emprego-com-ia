@@ -30,15 +30,16 @@ No vídeo eu uso a [Onihub](https://onihub.ai), que tem agente, tabela, rotina, 
 | Toda manhã | lê as vagas novas, corta, desconfia, dá nota e mostra três ou quatro | diz quero ou não quero |
 | Candidatura | prepara o currículo daquela vaga e as respostas do formulário | revisa e envia |
 | E-mail e agenda | avisa de teste, entrevista e prazo | aparece na hora certa |
-| Entrevista | treina com você e aponta onde você travou | responde falando |
+| Entrevista | treina com você e aponta onde você travou | manda "quero treinar" e responde falando |
 | Domingo | mostra onde a procura trava e propõe uma mudança | decide |
 
-## O que o guia proíbe
+## O que a IA não faz
 
-- Enviar candidatura, e-mail ou mensagem por você.
+- Enviar candidatura, e-mail ou mensagem sem você. Esse é o padrão, e o processo é seu: se quiser de outro jeito, combine com a sua IA.
 - Pedir senha, CPF, foto de documento ou selfie. Se alguém pedir isso em nome deste guia, não mande.
 - Inventar experiência no currículo.
-- Entrar na sua conta do LinkedIn para procurar ou se candidatar.
+
+O LinkedIn funciona sem entrar na sua conta. Se quiser conectar, dá, mas a conexão não é oficial e o LinkedIn é contra robôs. Você decide.
 
 ## Quanto custa
 
