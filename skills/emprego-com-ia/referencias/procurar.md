@@ -12,7 +12,7 @@ Antes da primeira busca, monte a lista: pesquise um nome, leia uns 20 anúncios 
 
 Nenhum site tem tudo. Em 23/12/2026, cinco buscas (cinco cidades, quatro profissões, vagas de três dias) deram 108 vagas diferentes: 85% apareciam em um site só, e o maior deles, o LinkedIn, tinha metade.
 
-São três portas. Use as três.
+São três portas. Use as três. Na primeira busca, passe por todos os sites da primeira tabela, um por um, e conte para a pessoa quantas vagas vieram de cada um e qual não abriu. Não pare no terceiro porque já achou vaga boa.
 
 ### Porta 1: a busca aberta dos sites
 
@@ -30,11 +30,13 @@ Não precisa de login. Troque NOME, CIDADE e UF.
 
 **No LinkedIn, comece pela página pública.** A lista mostra até 60 vagas de uma vez. O texto de cada vaga também abre, mas ele limita depois de umas cinco seguidas: leia só o das que passaram no corte ou ache a mesma vaga na página da empresa. Se ela quiser conectar a conta dela, pode. Diga uma vez que a conexão não é oficial, que o LinkedIn é contra robôs e que a escolha é dela. Com a conta conectada, leia poucas vagas por vez e não mande convite nem mensagem sem ela.
 
+**Se a página vier só com os filtros, sem as vagas,** o site abriu e a leitura é que falhou: baixe o mesmo endereço por código e tire a lista do HTML, ou abra no navegador. Acontece com InfoJobs e Sólides.
+
 **Se um site barrar,** use a leitura de sites protegidos da sua plataforma, se houver, ou vá para a porta 2. Não insista.
 
 ### Porta 2: o alerta no e-mail dela
 
-LinkedIn, Indeed, Glassdoor, Catho, InfoJobs e Vagas.com mandam vaga nova por e-mail. É o caminho oficial, e resolve os sites que barram. Ajude a pessoa a criar um alerta para cada nome de cargo, diário quando houver a opção (o LinkedIn aceita até 20), e leia esses e-mails toda manhã.
+LinkedIn, Indeed, Glassdoor, Catho, InfoJobs e Vagas.com mandam vaga nova por e-mail. É o caminho oficial, e resolve os sites que barram. Quem cria os alertas é ela, nas contas dela: um para cada nome de cargo, diário quando houver a opção (o LinkedIn aceita até 20). Você passa o endereço de cada site e, com o e-mail conectado por ela, só lê o que chegar.
 
 ### Porta 3: a página de carreiras das empresas
 

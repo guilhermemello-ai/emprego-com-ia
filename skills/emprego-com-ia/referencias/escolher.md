@@ -6,21 +6,21 @@ A ordem importa, porque cada passo deixa menos vaga para o próximo: cortar, des
 
 Corta quando o anúncio diz, com clareza, algo que está na lista "não aceito" dela, ou que ela não tem e não resolve em um mês: cidade, salário abaixo do mínimo, horário, tipo de contrato, registro profissional, carteira de motorista, diploma que a lei exige, vaga exclusiva de um grupo do qual ela não faz parte.
 
-- **Está só em "quero"? Não corta.** Baixa a nota. Se você não souber em qual lista entra (ela disse "de segunda a sexta", e a vaga tem sábado), pergunte uma vez e grave a resposta.
+- **Está só em "quero"? Não corta.** Baixa a nota. Se você não souber em qual lista entra (ela não aceita noite, e a vaga vai até as 20h), pergunte uma vez e grave a resposta.
 - **O anúncio não diz? Não corta.** Vira pergunta para a empresa.
 - **Pede anos de experiência? Não corta por isso.** Pela CLT (art. 442-A), a empresa não pode exigir comprovação de mais de seis meses no mesmo tipo de atividade. Conte na nota e deixe ela decidir.
 - Escreva o motivo do corte em uma linha. Ela pode discordar.
 
 ## 2. Desconfiar
 
-O alerta não entra na nota, porque ali ele sumiria no meio da conta. Ele aparece à parte, sempre com o trecho do anúncio que o causou.
+O alerta não entra na nota, porque ali ele sumiria no meio da conta. Ele aparece à parte, sempre com o trecho do anúncio que o causou. Diga quantas vagas você estranhou, mesmo que nenhuma.
 
 **Vermelho: não recebe nota, sai das opções do dia e vai para a lista "desconfiei destas".**
 - Pede dinheiro: taxa, curso, exame, uniforme, kit. O exame de admissão é por conta da empresa (CLT, art. 168), e agência de temporário não pode cobrar nada do trabalhador (Lei 6.019, art. 18).
 - Pede documento, selfie, senha, código do celular ou dado do banco antes da entrevista. Serve para tirar empréstimo no nome dela.
 - Contrata na hora, sem entrevista, só por WhatsApp ou Telegram.
 - E-mail ou site com nome parecido, que não é o da empresa.
-- CNPJ que não existe, está baixado ou é de outro ramo. Consulte de graça em `https://brasilapi.com.br/api/cnpj/v1/NUMERO`.
+- CNPJ que não existe, está baixado ou é de outro ramo. O cadastro da Receita é público e abre sem login, só com o número da empresa: `https://brasilapi.com.br/api/cnpj/v1/NUMERO`.
 
 **Amarelo: mostre, com o aviso e o que perguntar.**
 - Empresa confidencial.

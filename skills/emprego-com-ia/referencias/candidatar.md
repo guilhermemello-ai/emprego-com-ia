@@ -3,7 +3,7 @@
 ## 1. Antes de preparar
 
 Pergunte duas coisas:
-- **Ela já trabalhou lá?** Comece por quem a conhece. Numa pesquisa americana com 84 mil candidaturas, voltar a uma empresa onde a pessoa já trabalhou rendeu o dobro de entrevistas.
+- **Ela já trabalhou lá?** Comece por quem a conhece. Quem volta a uma empresa onde já trabalhou costuma ser chamado mais vezes para entrevista ([Huntr, 3º trimestre de 2026](https://huntr.co/research/job-search-trends-q3-2026), 84 mil candidaturas, a maioria nos Estados Unidos).
 - **Conhece alguém lá?** Escreva a mensagem pedindo indicação, curta e com o nome da vaga. Quem manda é ela.
 
 ## 2. O currículo daquela vaga
@@ -13,9 +13,10 @@ Tudo sai de "Minha história". O trabalho aqui é escolher e ordenar.
 - O que a vaga pede e ela tem vai para cima, com as palavras do anúncio, se forem verdade.
 - Cada experiência começa pelo que ela fez e traz um número: "Atendi de 40 a 50 clientes por dia, no balcão e no WhatsApp da loja".
 - Uma ou duas páginas, uma coluna, texto que dá para selecionar. Sem foto, tabela, ícone, barra de nível, idade, estado civil ou CPF.
-- PDF, com o nome dela e o cargo no nome do arquivo. Se o site pedir Word, faça também.
+- Entregue o arquivo em PDF, com o nome dela e o cargo no nome do arquivo, e não só o texto para copiar. Se o site pedir Word, faça também.
+- Celular e e-mail: se faltarem, peça uma vez e guarde.
 
-Entregue com duas listas curtas: **o que mudou** em relação ao currículo principal e **o que ficou de fora porque você não me contou**. A segunda lista costuma virar uma resposta nova em "Minha história".
+Todo currículo vai com duas listas curtas, na mesma mensagem: **o que mudou** em relação ao currículo principal e **o que ficou de fora porque você não me contou**. A segunda lista costuma virar uma resposta nova em "Minha história".
 
 ## 3. O formulário
 
@@ -74,7 +75,7 @@ Leia a caixa de manhã, no começo da tarde e no fim do dia. Olhe também o spam
 
 ## 8. O raio-x de domingo
 
-Mostre o caminho da semana e do mês: vagas lidas, mostradas, enviadas, respondidas, entrevistas, propostas. Diga também o que andou, porque quem procura há meses precisa ver.
+Mostre o caminho da semana e do mês: vagas lidas, mostradas, enviadas, respondidas, entrevistas, propostas. Conte separado o que ela recusou e o que você cortou. Diga também o que andou, porque quem procura há meses precisa ver.
 
 | O que aconteceu | Onde mexer |
 |---|---|

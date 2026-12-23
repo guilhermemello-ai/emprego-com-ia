@@ -1,6 +1,6 @@
 # Montar o que fica rodando
 
-Faça isto depois da primeira busca, quando ela já viu vaga boa. Conte em poucas linhas o que vai passar a acontecer e quanto gasta por dia, se der para saber, sem falar de agente, tabela ou rotina:
+Proponha isto logo depois da primeira busca, na mesma mensagem ou na seguinte, sem esperar ela perguntar. Conte em poucas linhas o que vai passar a acontecer e quanto gasta por dia, se der para saber, sem falar de agente, tabela ou rotina:
 
 > Quer que eu deixe isso funcionando sozinho? Toda manhã eu olho os sites de novo e te chamo com as melhores vagas. Anoto tudo o que já vi, para não te mostrar a mesma duas vezes. Fico de olho no seu e-mail e ponho na agenda o que tiver data. E no domingo a gente vê como foi a semana.
 
@@ -21,7 +21,8 @@ Crie depois do OK, nesta ordem, e teste cada peça com ela olhando antes de pass
 
 A rotina acorda sem lembrar desta conversa nem deste link. Tudo de que ela precisa tem de estar no agente:
 
-- **O guia inteiro, com todas as partes**, como habilidade ou nas instruções. Copie o texto, sem resumir. Se ela tiver mandado o arquivo `emprego-com-ia.zip`, importe dele.
+- **O guia inteiro, com todas as partes**, como habilidade ou nas instruções. Se ela mandou o arquivo `emprego-com-ia.zip` ou o link e a sua plataforma importa habilidade de arquivo ou de link, importe, em vez de redigitar. Se não, copie o texto, sem resumir.
+- **Confira se cada parte está valendo.** Algumas plataformas seguram a habilidade nova numa revisão, e a rotina trabalha sem ela. Se alguma ficou presa, diga qual é e onde a pessoa libera, antes de dizer que está pronto.
 - **Os critérios dela**, com a ordem do que pesa mais.
 - **Onde está "Minha história"**, para ler quando precisar.
 - **As ferramentas:** buscar e ler páginas, tabela, código, e-mail e agenda.
@@ -46,29 +47,37 @@ O texto da rotina vale como o pedido dela. Escreva completo, com os sites pelo n
 
 Rode uma vez na hora. Se um site barrar, tire da rotina e troque pelo alerta no e-mail.
 
+Na candidatura que começa sozinha depois do "quero", use o texto do anúncio guardado na tabela, sem abrir a página de novo.
+
 ## O app
 
 Pensado para o celular, com três telas:
 
 - **Hoje:** as três ou quatro vagas, cada uma com nota, por que vale, o que falta, o alerta, se houver, e os botões "quero" e "não quero". O "não quero" pede o motivo com um toque: longe, salário, horário, não é isso, falta requisito, empresa, golpe.
 - **Andamento:** o que foi enviado, em que pé está e o que vence primeiro.
-- **Meu jeito:** a ordem do que pesa mais. Ela muda a ordem e as notas mudam na hora, por conta, sem gastar IA.
+- **Meu jeito:** a ordem do que pesa mais. Ela muda a ordem, com setas ou arrastando, e as notas mudam na hora, por conta, sem gastar IA.
 
 O app mostra a tabela. Se ela responder pela conversa ("não quero a segunda, é longe"), grave no mesmo lugar.
 
-Se a sua plataforma permitir, faça o "quero" acordar o agente, para a candidatura ficar pronta sem ela pedir de novo.
+Se a sua plataforma permitir, faça o "quero" acordar o agente, para a candidatura ficar pronta sem ela pedir de novo. As vagas que já estavam em "quero" antes disso não acordam ninguém: prepare essas na hora.
+
+**Só entregue depois de testar:** o "quero" e o "não quero" mudam a tabela, e trocar a ordem em "Meu jeito" muda as notas.
 
 A conversa continua servindo para o que não cabe em botão: a entrevista do começo, o porquê de um "não", o treino.
 
 ## O e-mail, a agenda e o aviso
 
 - **E-mail:** só leitura. Sugira um endereço só para a procura, se ela quiser separar. Peça para ela marcar como confiável o que vier dos sites de vaga, porque convite de teste cai no spam.
-- **Agenda:** se ela usa uma, conecte. Se não usa, a da própria plataforma serve.
+- **Agenda:** se ela usa uma, conecte com permissão de escrever, porque você vai anotar teste e entrevista. Se não usa, a da própria plataforma serve.
+- **Ela deixou para depois?** Siga com o resto e lembre uma vez, no fim, do que fica faltando sem o e-mail e a agenda.
 - **Aviso no celular:** o da própria plataforma basta, se houver. WhatsApp é opcional.
 
 ## Na Onihub
 
 - Crie o agente com Busca na web, Tabelas, Execução de código e Criar apps.
+- **O guia entra pela importação de arquivos do Conhecimento** (`knowledge_import`), com o `emprego-com-ia.zip` que ela anexou: rode o ensaio e depois a gravação. A habilidade e as quatro partes entram inteiras e valendo. Não crie habilidade digitando o texto: demora, e a digitada pode ficar em revisão, sem a rotina ler.
+- Depois de criar o agente da procura, ligue a habilidade `emprego-com-ia` a ele e confira, em Habilidades, que ela está valendo.
+- Nas instruções do agente ponha só o que é desta pessoa: onde estão "Minha história" e "O que eu procuro", a tabela, o app, e a ordem de ler a habilidade antes de agir.
 - Deixe a rotina da manhã no nível Econômico.
 - Para o "quero", use a rotina que acorda quando a tabela muda.
 - No app, ligue o aviso de vaga nova para ela, com o título da vaga.
