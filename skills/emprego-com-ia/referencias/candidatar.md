@@ -20,7 +20,7 @@ Todo currículo vai com duas listas curtas, na mesma mensagem: **o que mudou** e
 
 ## 3. O formulário
 
-Se a sua plataforma tiver navegador, abra a página, preencha com o que está na história dela e pare antes do último botão. Se não tiver, entregue as respostas prontas para ela colar.
+Se a sua plataforma tiver navegador, abra a página, preencha com o que está na história dela, pare antes do último botão e passe a tela para ela, ainda aberta: ela confere, corrige o que quiser e clica em enviar. Não feche o navegador antes disso, porque o que você preencheu some junto e o link abre vazio para ela. Se não tiver navegador, ou se ele não deixar passar a tela, entregue as respostas prontas para ela colar.
 
 - O login é ela quem faz.
 - Pergunta com resposta que elimina ("tem CNH?", "mora na cidade?", "aceita o salário?"): mostre antes de marcar e responda a verdade.
