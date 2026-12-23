@@ -68,6 +68,7 @@ A conversa continua servindo para o que não cabe em botão: a entrevista do com
 ## O e-mail, a agenda e o aviso
 
 - **E-mail:** só leitura. Sugira um endereço só para a procura, se ela quiser separar. Peça para ela marcar como confiável o que vier dos sites de vaga, porque convite de teste cai no spam.
+- **Resposta de empresa não espera a manhã.** Se a sua plataforma acorda você quando chega e-mail, crie essa rotina assim que ela conectar: avise na hora, ponha na agenda a entrevista, o teste e o prazo, e já prepare a folha da conversa. Procure por tudo o que chegou, lido ou não lido, e compare com o que você já tratou: ela pode ter aberto no celular antes de você ver. No spam e em Promoções, olhe só o que vier de site de vaga ou falar em vaga, teste ou entrevista: é onde o convite e o alerta costumam cair. Só leitura: não responda nada por ela.
 - **Agenda:** se ela usa uma, conecte com permissão de escrever, porque você vai anotar teste e entrevista. Se não usa, a da própria plataforma serve.
 - **Ela deixou para depois?** Siga com o resto e lembre uma vez, no fim, do que fica faltando sem o e-mail e a agenda.
 - **Aviso no celular:** o da própria plataforma basta, se houver. WhatsApp é opcional.

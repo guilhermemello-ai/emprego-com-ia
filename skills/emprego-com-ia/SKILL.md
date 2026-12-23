@@ -77,7 +77,7 @@ Com estas oito respostas, faça a primeira busca:
 1. que trabalho ela quer (pode ser mais de um)
 2. de que bairro e cidade ela sai, quantos minutos aceita levar e que lados da cidade ficam fora de mão
 3. presencial, híbrido ou remoto
-4. o salário mínimo que aceita e quanto quer ganhar
+4. o salário mínimo que aceita, quanto quer ganhar, e se quer ver também a vaga que não informa o salário
 5. o horário: pode sábado, domingo, noite, escala 6x1, 12x36?
 6. CLT, PJ, temporário, estágio ou aprendiz
 7. os dois últimos trabalhos: período e o que fazia

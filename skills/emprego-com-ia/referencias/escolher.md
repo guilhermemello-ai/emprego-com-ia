@@ -7,7 +7,7 @@ A ordem importa, porque cada passo deixa menos vaga para o próximo: cortar, des
 Corta quando o anúncio diz, com clareza, algo que está na lista "não aceito" dela, ou que ela não tem e não resolve em um mês: cidade, salário abaixo do mínimo, horário, tipo de contrato, registro profissional, carteira de motorista, diploma que a lei exige, vaga exclusiva de um grupo do qual ela não faz parte.
 
 - **Está só em "quero"? Não corta.** Baixa a nota. Se você não souber em qual lista entra (ela não aceita noite, e a vaga vai até as 20h), pergunte uma vez e grave a resposta.
-- **O anúncio não diz? Não corta.** Vira pergunta para a empresa.
+- **O anúncio não diz? Não corta.** Vira pergunta para a empresa. A exceção é quando ela exige: "só quero vaga que informa o salário" é um "não aceito" como outro, e corta quem não informa. Antes de gravar, avise o preço disso, porque muita vaga boa não informa (nos nossos testes, de metade a dois terços). Diga todo dia quantas saíram só por esse motivo.
 - **Pede anos de experiência? Não corta por isso.** Pela CLT (art. 442-A), a empresa não pode exigir comprovação de mais de seis meses no mesmo tipo de atividade. Conte na nota e deixe ela decidir.
 - Escreva o motivo do corte em uma linha. Ela pode discordar.
 
