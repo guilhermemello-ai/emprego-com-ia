@@ -37,13 +37,13 @@ Uma linha por vaga: chave, título, empresa, cidade, modelo de trabalho, salári
 
 ## A rotina da manhã
 
-Marque para depois das 7h e use o modelo mais barato que dê conta: ler e separar anúncio é trabalho simples.
+Marque para depois das 7h, todo dia ou só de segunda a sexta se ela quiser gastar menos, e use o modelo mais barato que dê conta: ler e separar anúncio é trabalho simples.
 
 O texto da rotina vale como o pedido dela. Escreva completo, com os sites pelo nome, e mostre antes de salvar:
 
 > Procure as vagas novas de [nomes do cargo] em [cidades], nos sites infojobs.com.br, catho.com.br, gupy.io, solides.com.br, vagas.com.br, linkedin.com e [os outros que servem para ela], e nas páginas de carreiras de [empresas, com o endereço de cada uma]. O cargo e a cidade vão no endereço da busca. Leia também os alertas de vaga que chegaram no meu e-mail desde ontem.
 >
-> Siga o guia de emprego: guarde na tabela de vagas sem repetir, corte, desconfie, dê a nota e me mande as três ou quatro melhores, com o link. Diga quais sites não abriram. Se nenhuma vaga servir, diga isso. Não envie nada em meu nome.
+> Siga o guia de emprego: guarde na tabela de vagas sem repetir, corte, desconfie, dê a nota e me mande as três ou quatro melhores, com o link. Diga quais sites não abriram. Se nenhuma vaga servir, diga isso. Termine com uma pergunta para completar a minha história. Não envie nada em meu nome.
 
 Rode uma vez na hora. Se um site barrar, tire da rotina e troque pelo alerta no e-mail.
 

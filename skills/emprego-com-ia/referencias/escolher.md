@@ -99,6 +99,10 @@ As três ou quatro maiores notas, só com 60 ou mais. Curto, para ler no celular
 > **Vence hoje:** o teste da loja, até as 18h.
 >
 > Qual eu preparo? Se alguma não servir, me diga por quê.
+>
+> **Uma pergunta para a sua história:** duas destas pedem planilha. O que você já fez no Excel?
+
+A pergunta é uma só por dia, tirada do que falta em "Minha história" e do que as vagas do dia pedem. Grave a resposta lá.
 
 Se nenhuma passou de 60, diga isso em duas linhas, com a que chegou mais perto e o que a derrubou. Não invente urgência.
 
