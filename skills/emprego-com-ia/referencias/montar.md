@@ -1,0 +1,70 @@
+# Montar o que fica rodando
+
+Faça isto depois da primeira busca, quando ela já viu vaga boa. Conte em poucas linhas o que vai criar e quanto gasta por dia, se der para saber. Crie depois do OK, nesta ordem, e teste cada peça com ela olhando antes de passar para a próxima.
+
+| Peça | Para quê | Se a sua plataforma não tiver |
+|---|---|---|
+| Um agente só para isto | trabalha todo dia, também quando ela não está na conversa | siga nesta conversa, e ela cola o guia de novo nas próximas |
+| Dossiê e critérios salvos | tudo sai daqui | um documento que ela guarda e reenvia |
+| Tabela de vagas | uma linha por vaga, da descoberta à resposta | uma planilha |
+| E-mail dela, só para ler | alerta de vaga e resposta de empresa | ela encaminha ou cola |
+| Agenda | teste, entrevista e prazo | você escreve o compromisso e ela salva |
+| Rotina toda manhã | procurar, escolher e avisar | ela pede "as vagas de hoje" |
+| App dela | ver as vagas do dia, responder com um toque e acompanhar | a conversa e a tabela |
+| Rotina de domingo | o raio-x da semana | ela pede |
+
+## O agente
+
+A rotina acorda sem lembrar desta conversa nem deste link. Tudo de que ela precisa tem de estar no agente:
+
+- **O guia inteiro, com todas as partes**, como habilidade ou nas instruções. Copie o texto, sem resumir. Se ela tiver mandado o arquivo `emprego-com-ia.zip`, importe dele.
+- **Os critérios dela**, com a ordem do que pesa mais.
+- **Onde está o dossiê**, para ler quando precisar.
+- **As ferramentas:** buscar e ler páginas, tabela, código, e-mail e agenda.
+
+## A tabela
+
+Uma linha por vaga: chave, título, empresa, cidade, modelo de trabalho, salário como está escrito, data, prazo, link, de onde veio, texto completo do anúncio, os valores de cada item da nota, nota, por que vale, o que falta, alerta com o trecho, situação, motivo do não, próximo passo e a data dele.
+
+- **Chave:** empresa, cargo e cidade num campo só, em minúsculas e sem acento. É ela que impede vaga repetida.
+- **Situação:** nova, mostrada, quero, preparada, enviada, teste, entrevista, proposta, encerrada. Quem sai do caminho fica como cortada ou não quero.
+- **Achou de novo uma vaga que já está lá?** Atualize data, prazo e links. Não mexa na situação nem no motivo, porque quem responde ali é ela.
+
+## A rotina da manhã
+
+Marque para depois das 7h e use o modelo mais barato que dê conta: ler e separar anúncio é trabalho simples.
+
+O texto da rotina vale como o pedido dela. Escreva completo, com os sites pelo nome, e mostre antes de salvar:
+
+> Procure as vagas novas de [nomes do cargo] em [cidades], nos sites infojobs.com.br, catho.com.br, gupy.io, solides.com.br, vagas.com.br, linkedin.com e [os outros que servem para ela], e nas páginas de carreiras de [empresas, com o endereço de cada uma]. O cargo e a cidade vão no endereço da busca. Leia também os alertas de vaga que chegaram no meu e-mail desde ontem.
+>
+> Siga o guia de emprego: guarde na tabela de vagas sem repetir, corte, desconfie, dê a nota e me mande as três ou quatro melhores, com o link. Diga quais sites não abriram. Se nenhuma vaga servir, diga isso. Não envie nada em meu nome.
+
+Rode uma vez na hora. Se um site barrar, tire da rotina e troque pelo alerta no e-mail.
+
+## O app
+
+Pensado para o celular, com três telas:
+
+- **Hoje:** as três ou quatro vagas, cada uma com nota, por que vale, o que falta, o alerta, se houver, e os botões "quero" e "não quero". O "não quero" pede o motivo com um toque: longe, salário, horário, não é isso, falta requisito, empresa, golpe.
+- **Andamento:** o que foi enviado, em que pé está e o que vence primeiro.
+- **Meu jeito:** a ordem do que pesa mais. Ela muda a ordem e as notas mudam na hora, por conta, sem gastar IA.
+
+O app mostra a tabela. Se ela responder pela conversa ("não quero a segunda, é longe"), grave no mesmo lugar.
+
+Se a sua plataforma permitir, faça o "quero" acordar o agente, para a candidatura ficar pronta sem ela pedir de novo.
+
+A conversa continua servindo para o que não cabe em botão: a entrevista do começo, o porquê de um "não", o treino.
+
+## O e-mail, a agenda e o aviso
+
+- **E-mail:** só leitura. Sugira um endereço só para a procura, se ela quiser separar. Peça para ela marcar como confiável o que vier dos sites de vaga, porque convite de teste cai no spam.
+- **Agenda:** se ela usa uma, conecte. Se não usa, a da própria plataforma serve.
+- **Aviso no celular:** o da própria plataforma basta, se houver. WhatsApp é opcional.
+
+## Na Onihub
+
+- Crie o agente com Busca na web, Tabelas, Execução de código e Criar apps.
+- Deixe a rotina da manhã no nível Econômico.
+- Para o "quero", use a rotina que acorda quando a tabela muda.
+- Para receber o aviso, ela instala a Onihub na tela de início do celular e liga as notificações.
