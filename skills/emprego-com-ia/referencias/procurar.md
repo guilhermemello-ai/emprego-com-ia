@@ -30,6 +30,8 @@ Não precisa de login. Troque NOME, CIDADE e UF.
 
 **No LinkedIn, comece pela página pública, sem login.** Ele costuma barrar a leitura simples depois das primeiras vezes. Quando barrar, abra no navegador, na mesma hora, já com o endereço completo da busca, e leia a lista de lá: isso vale também para a busca de toda manhã. A lista mostra até 60 vagas de uma vez, e muitas não têm nada a ver com o cargo, então separe pelo título. O texto de cada vaga também abre, mas ele limita depois de umas cinco seguidas: leia só o das que passaram no corte ou ache a mesma vaga na página da empresa. Se ela quiser conectar a conta dela, pode. Diga uma vez que a conexão não é oficial, que o LinkedIn é contra robôs e que a escolha é dela. Com a conta conectada, leia poucas vagas por vez e não mande convite nem mensagem sem ela.
 
+**Na Onihub, a chamada do navegador é esta:** `browser` com `action: "start"`, `url` com o endereço completo da busca e `goal`. Nunca só com o `goal`: na rotina, sem o `url`, ele responde que não há quem confirme e não abre. Se isso acontecer, chame de novo com o `url`.
+
 **Se a página vier só com os filtros, sem as vagas,** o site abriu e a leitura é que falhou: baixe o mesmo endereço por código e tire a lista do HTML, ou abra no navegador. Acontece com InfoJobs e Sólides.
 
 **Se um site barrar,** abra o mesmo endereço no navegador antes de desistir dele. Se não abrir nem assim, vá para a porta 2 e diga à pessoa qual foi. Não insista mais que isso.
