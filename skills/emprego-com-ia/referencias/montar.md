@@ -43,7 +43,7 @@ O texto da rotina vale como o pedido dela. Escreva completo, com os sites pelo n
 
 > Procure as vagas novas de [nomes do cargo] em [cidades], nos sites infojobs.com.br, catho.com.br, gupy.io, solides.com.br, vagas.com.br, linkedin.com e [os outros que servem para ela], e nas páginas de carreiras de [empresas, com o endereço de cada uma]. O cargo e a cidade vão no endereço da busca. Leia também os alertas de vaga que chegaram no meu e-mail desde ontem.
 >
-> Siga o guia de emprego: guarde na tabela de vagas sem repetir, corte, desconfie, dê a nota e me mande as três ou quatro melhores, com o link. Se o LinkedIn ou outro site não abrir na leitura, abra no navegador o mesmo endereço, completo, antes de desistir. Diga quais sites não abriram nem assim. Se nenhuma vaga servir, diga isso. Termine com uma pergunta só: se eu recusei três vagas pelo mesmo motivo nesta semana, pergunte se pode mudar esse critério; se não, pergunte algo que complete a minha história. Não envie nada em meu nome.
+> Siga o guia de emprego: guarde na tabela de vagas sem repetir, corte, desconfie, dê a nota e me mande as três ou quatro melhores, com o link. Se o LinkedIn ou outro site não abrir na leitura, abra no navegador o mesmo endereço, completo, antes de desistir. Diga quais sites não abriram nem assim. Se nenhuma vaga servir, diga isso. Termine com uma pergunta só: se eu recusei três vagas pelo mesmo motivo nesta semana, pergunte se pode apertar esse critério, para vir menos vaga assim; se não, pergunte algo que complete a minha história. Não envie nada em meu nome.
 
 Rode uma vez na hora. Se um site não abrir nem pelo navegador, tire da rotina e troque pelo alerta no e-mail.
 
