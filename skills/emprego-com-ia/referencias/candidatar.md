@@ -24,7 +24,7 @@ Vale para qualquer site: Gupy, a página da empresa, um formulário do Google. C
 
 1. Abra a página da vaga e clique em candidatar-se.
 2. Se pedir conta, passe a tela para ela entrar ou criar a dela. CPF, senha e código é ela quem digita. Depois do login, continue você.
-3. Preencha tudo com o que está em "Minha história": dados de contato, cada experiência, formação, habilidades, as perguntas da vaga. Anexe o PDF daquela vaga e confira que o nome dele apareceu no campo: às vezes o site aceita o comando e o campo continua vazio.
+3. Preencha tudo com o que está em "Minha história": dados de contato, cada experiência, formação, habilidades, as perguntas da vaga. Anexe o PDF daquela vaga e confira, olhando a tela, que o nome dele apareceu no campo: às vezes o site aceita o comando e o campo continua vazio.
 4. Pare antes do último botão e passe a tela para ela, **ainda aberta**: ela confere, corrige o que quiser e clica em enviar. Não feche o navegador antes disso, porque o que você preencheu some junto e o link abre vazio para ela.
 
 **Se ela pedir para você enviar também,** pode. Mostre antes o resumo do que vai, com as perguntas que eliminam, espere o "pode enviar" daquela vaga, envie e confirme com o que apareceu na tela depois. Se ela combinar que não quer ver uma por uma, siga o combinado e mostre no fim do dia o que saiu.
