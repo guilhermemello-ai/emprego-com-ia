@@ -40,7 +40,7 @@ LinkedIn, Indeed, Glassdoor, Catho, InfoJobs e Vagas.com mandam vaga nova por e-
 
 ### Porta 3: a página de carreiras das empresas
 
-Pergunte por 10 a 20 empresas: onde ela já trabalhou, onde conhece alguém, as que ficam perto, as que admira. Guarde o endereço da página de vagas de cada uma e olhe todo dia. Quando a mesma vaga estiver no site da empresa e em outro, o link que vale é o da empresa.
+Pergunte por 10 a 20 empresas: onde ela já trabalhou, onde conhece alguém, as que ficam perto, as que admira. Ache a página de vagas de cada uma, na hora, e confira que ela abre e mostra as vagas: muita empresa usa a Gupy, o Vagas.com ou o portal do grupo a que pertence, e algumas só abrem no navegador. Diga à pessoa quais achou. Guarde o endereço de cada uma e olhe todo dia. Quando a mesma vaga estiver no site da empresa e em outro, o link que vale é o da empresa.
 
 ### A mais, conforme a pessoa
 
