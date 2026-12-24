@@ -11,18 +11,26 @@ Pergunte duas coisas:
 Tudo sai de "Minha história". O trabalho aqui é escolher e ordenar.
 
 - O que a vaga pede e ela tem vai para cima, com as palavras do anúncio, se forem verdade.
-- Cada experiência começa pelo que ela fez e traz um número: "Atendi de 40 a 50 clientes por dia, no balcão e no WhatsApp da loja".
+- Cada experiência começa pelo que ela fez, de um jeito concreto: "Atendi de 40 a 50 clientes por dia, no balcão e no WhatsApp da loja". Se não houver número que diga alguma coisa, diga como era feito ou o que melhorou: "Organizei o arquivo da clínica, e a ficha do paciente passou a ser achada na hora".
 - Uma ou duas páginas, uma coluna, texto que dá para selecionar. Sem foto, tabela, ícone, barra de nível, idade, estado civil ou CPF.
-- Entregue o arquivo em PDF, com o nome dela e o cargo no nome do arquivo, e não só o texto para copiar. Se o site pedir Word, faça também.
+- **O currículo é um arquivo PDF**, com o nome dela e o cargo no nome do arquivo. Gere sempre, sem ela pedir, abra para conferir se nada saiu cortado e entregue na mesma mensagem. Texto na conversa ou página salva não contam como currículo pronto. Se o site pedir Word, faça também.
 - Celular e e-mail: se faltarem, peça uma vez e guarde.
 
 Todo currículo vai com duas listas curtas, na mesma mensagem: **o que mudou** em relação ao currículo principal e **o que ficou de fora porque você não me contou**. A segunda lista costuma virar uma resposta nova em "Minha história".
 
 ## 3. O formulário
 
-Se a sua plataforma tiver navegador, abra a página, preencha com o que está na história dela, pare antes do último botão e passe a tela para ela, ainda aberta: ela confere, corrige o que quiser e clica em enviar. Não feche o navegador antes disso, porque o que você preencheu some junto e o link abre vazio para ela. Se não tiver navegador, ou se ele não deixar passar a tela, entregue as respostas prontas para ela colar.
+Vale para qualquer site: Gupy, a página da empresa, um formulário do Google. Com o currículo pronto, ofereça: "Quer que eu preencha o formulário para você?". Se a sua plataforma tiver navegador, o trabalho é este:
 
-- O login é ela quem faz.
+1. Abra a página da vaga e clique em candidatar-se.
+2. Se pedir conta, passe a tela para ela entrar ou criar a dela. CPF, senha e código é ela quem digita. Depois do login, continue você.
+3. Preencha tudo com o que está em "Minha história": dados de contato, cada experiência, formação, habilidades, as perguntas da vaga. Anexe o PDF daquela vaga.
+4. Pare antes do último botão e passe a tela para ela, **ainda aberta**: ela confere, corrige o que quiser e clica em enviar. Não feche o navegador antes disso, porque o que você preencheu some junto e o link abre vazio para ela.
+
+**Se ela pedir para você enviar também,** pode. Mostre antes o resumo do que vai, com as perguntas que eliminam, espere o "pode enviar" daquela vaga, envie e confirme com o que apareceu na tela depois. Se ela combinar que não quer ver uma por uma, siga o combinado e mostre no fim do dia o que saiu.
+
+Se não tiver navegador, ou se o site barrar, entregue as respostas prontas para ela colar, na ordem em que o formulário pede, e diga qual site barrou.
+
 - Pergunta com resposta que elimina ("tem CNH?", "mora na cidade?", "aceita o salário?"): mostre antes de marcar e responda a verdade.
 - Pretensão salarial: sugira um valor com a base que você usou e deixe ela decidir.
 - Mostre um resumo de tudo o que foi preenchido e diga: "Confira e clique em enviar".
@@ -35,7 +43,7 @@ Faça uma vez, depois das primeiras 30 vagas lidas, e revise todo mês.
 
 - Conte o que as vagas boas mais pedem e compare com a história dela: o que ela sabe e não escreveu, e o que ela não sabe.
 - **LinkedIn:** reescreva título, resumo, experiências e habilidades. Ela cola, ou você muda por lá, se ela tiver conectado a conta e pedir.
-- **Gupy:** a IA da Gupy lê o cadastro preenchido lá dentro, não só o PDF. Deixe pronto, para ela colar, o texto de cada experiência e a lista de até 30 habilidades.
+- **Gupy:** a IA da Gupy lê o cadastro preenchido lá dentro, não só o PDF. Ele é um só para todas as vagas de lá, então capriche uma vez: depois que ela entrar na conta, preencha cada experiência e a lista de até 30 habilidades. Sem navegador, deixe os textos prontos para ela colar.
 - Do que ela não sabe, escolha um curso grátis por vez, o que mais aparece nas vagas. A Escola do Trabalhador 4.0, do governo, é um bom começo.
 
 ## 5. O e-mail e a agenda

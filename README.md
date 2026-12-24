@@ -20,7 +20,7 @@ A conversa do começo leva uns 20 minutos, e você pode responder por áudio. Te
 
 **Prefere mandar o arquivo?** Baixe o [emprego-com-ia.zip](https://github.com/guilhermemello-ai/emprego-com-ia/raw/main/emprego-com-ia.zip), anexe na conversa e mande a mesma mensagem, trocando o endereço por "o arquivo anexado".
 
-No vídeo eu uso a [Onihub](https://onihub.ai), que tem agente, tabela, rotina, app e leitura de e-mail no mesmo lugar. Em outra IA, o guia usa o que ela tiver. Sem rotina, por exemplo, você pede "as vagas de hoje" toda manhã.
+No vídeo eu uso a [Onihub](https://onihub.ai), que tem agente, tabela, rotina, app e leitura de e-mail no mesmo lugar. Dá para [testar de graça](https://www.onihub.ai/planos), sem cartão. Em outra IA, o guia usa o que ela tiver. Sem rotina, por exemplo, você pede "as vagas de hoje" toda manhã.
 
 ## Como fica o seu dia
 
@@ -28,7 +28,7 @@ No vídeo eu uso a [Onihub](https://onihub.ai), que tem agente, tabela, rotina, 
 |---|---|---|
 | Primeiro dia | entrevista, acha o que falta no currículo e faz a primeira busca | responde e confere |
 | Toda manhã | lê as vagas novas, corta, desconfia, dá nota e mostra três ou quatro | diz quero ou não quero |
-| Candidatura | prepara o currículo daquela vaga e as respostas do formulário | revisa e envia |
+| Candidatura | faz o currículo daquela vaga em PDF e preenche o formulário, se você quiser | entra na sua conta, revisa e envia |
 | E-mail e agenda | avisa de teste, entrevista e prazo | aparece na hora certa |
 | Entrevista | treina com você e aponta onde você travou | manda "quero treinar" e responde falando |
 | Domingo | mostra onde a procura trava e propõe uma mudança | decide |

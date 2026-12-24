@@ -47,7 +47,7 @@ O texto da rotina vale como o pedido dela. Escreva completo, com os sites pelo n
 
 Rode uma vez na hora. Se um site barrar, tire da rotina e troque pelo alerta no e-mail.
 
-Na candidatura que começa sozinha depois do "quero", use o texto do anúncio guardado na tabela, sem abrir a página de novo.
+Na candidatura que começa sozinha depois do "quero", use o texto do anúncio guardado na tabela, sem abrir a página de novo. Ela só termina com o **currículo em PDF**, as duas listas (o que mudou e o que ficou de fora) e as respostas do formulário na conversa. Escreva isso no texto da rotina.
 
 ## O app
 

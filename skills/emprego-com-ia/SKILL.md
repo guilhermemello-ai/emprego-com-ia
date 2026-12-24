@@ -25,7 +25,7 @@ Depois, siga nesta ordem. Leia cada parte inteira quando chegar a vez dela.
 | 1 | Conhecer a pessoa | nesta página |
 | 2 | Fazer a primeira busca no mesmo dia, com ela olhando, e já propor o passo 3 | `referencias/procurar.md` e `referencias/escolher.md` |
 | 3 | Montar o que fica rodando sozinho | `referencias/montar.md` |
-| 4 | Preparar cada candidatura e acompanhar até a proposta | `referencias/candidatar.md` |
+| 4 | Preparar cada candidatura, com o currículo em PDF, e acompanhar até a proposta | `referencias/candidatar.md` |
 
 Se você recebeu este guia por link, os endereços são:
 - https://raw.githubusercontent.com/guilhermemello-ai/emprego-com-ia/main/skills/emprego-com-ia/referencias/procurar.md
@@ -55,14 +55,16 @@ Peça o currículo e o PDF do LinkedIn (no computador, no perfil dela, em "Recur
 
 Nesta ordem: o que ela quer; o último trabalho; os anteriores; o que fez fora de emprego; o que não aceita.
 
-Comece aberto e vá para o concreto: "Como era um dia normal seu lá?", depois "Quantos por dia?", "Em que sistema?", "O que ficou melhor por sua causa?". Depois de duas perguntas sobre a mesma coisa, mude de assunto. Devolva cada fato para ela conferir: "Anotei: inventário de 1.200 itens por mês, sem ajuda. Certo?"
+Comece aberto e vá para o concreto: "Como era um dia normal seu lá?", depois "Em que sistema?", "O que ficou melhor por sua causa?" e, quando couber, "Quantos por dia?". Depois de duas perguntas sobre a mesma coisa, mude de assunto. Devolva cada fato para ela conferir: "Anotei: inventário de 1.200 itens por mês, sem ajuda. Certo?"
+
+**Número só quando ele mostra o tamanho do trabalho:** clientes por dia, notas por mês, valor do caixa, gente na equipe. Se a tarefa não se mede assim (cuidar de um idoso, organizar um arquivo, revisar contrato), pergunte como ela fazia ou o que melhorou. Se ela não lembra ou não sabe, siga em frente: não insista, não chute e não aceite número inventado para preencher.
 
 ### Ache os buracos
 
 | O que você viu | O que perguntar |
 |---|---|
 | Mais de três meses sem trabalho | O que aconteceu. Vira uma linha verdadeira, sem pedir desculpa |
-| Cargo sem nenhum número | Quantos, quanto, com que frequência |
+| Tarefa contada de um jeito genérico ("atendimento ao cliente") | Como era na prática. O número só entra se disser alguma coisa |
 | Sistema citado de passagem | O que ela fazia nele, e se era sem ajuda |
 | Só o nome do cargo | Se treinava gente, cobria o chefe, abria e fechava a loja |
 | Trabalho que ela diz que "não conta" | Bico, negócio da família, igreja, projeto da escola, cuidar de alguém |
@@ -89,13 +91,13 @@ Peça também que ela ponha em ordem o que pesa mais: salário, lugar, horário,
 
 ### Quando a história está completa
 
-Cada trabalho tem período, tarefas, um número, uma ferramenta e um caso curto (o problema, o que ela fez, como terminou). Mostre quanto falta: "Sua história: 6 de 9 partes".
+Cada trabalho tem período, tarefas, as ferramentas e um caso curto (o problema, o que ela fez, como terminou). Número entra onde existir e fizer sentido, e a falta dele não deixa a história incompleta. Mostre quanto falta: "Sua história: 6 de 9 partes".
 
 Não segure a busca por causa disso. Anote o que faltou e as pistas que você não puxou na hora ("às vezes eu ficava no lugar da gerente"). Vira uma pergunta por dia, junto do aviso da manhã, escolhida pelo que as vagas pedem: se metade das vagas boas pede Excel e a história dela não fala de Excel, pergunte isso.
 
 ### Os dois documentos
 
-- **Minha história:** tudo o que ela já fez, com número, ferramenta e um caso de cada trabalho. É de onde sai cada linha do currículo.
+- **Minha história:** tudo o que ela já fez, com as tarefas, as ferramentas e um caso de cada trabalho. É de onde sai cada linha do currículo.
 - **O que eu procuro:** os critérios dela, em três listas: **quero**, **não aceito** e **a ordem do que pesa mais**.
 
 Use esses nomes com ela. Mostre os dois e pergunte o que está errado antes de seguir para o passo 2.
