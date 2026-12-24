@@ -26,13 +26,13 @@ Não precisa de login. Troque NOME, CIDADE e UF.
 | Gupy | empresa média e grande, com data e prazo | `https://portal.gupy.io/api/job-search/jobs?jobName=NOME&city=CIDADE&limit=100&offset=0` devolve os dados prontos. Remoto: `&workplaceType=remote` no lugar da cidade |
 | Sólides | empresa pequena; a página já traz as perguntas da candidatura | `https://vagas.solides.com.br/vagas/CIDADE-UF/NOME-DO-CARGO` |
 | Vagas.com | empresa grande | `https://www.vagas.com.br/vagas-de-NOME-DO-CARGO-em-CIDADE?ordenar_por=mais_recentes` |
-| Indeed | empresa pequena, salário na lista | `https://br.indeed.com/jobs?q=NOME&l=CIDADE, UF&fromage=1&sort=date`. Costuma barrar leitura automática: use a porta 2 |
+| Indeed | empresa pequena, salário na lista | `https://br.indeed.com/jobs?q=NOME&l=CIDADE, UF&fromage=1&sort=date`. Costuma barrar: tente o navegador uma vez e, se não abrir, use a porta 2 |
 
-**No LinkedIn, comece pela página pública.** A lista mostra até 60 vagas de uma vez. O texto de cada vaga também abre, mas ele limita depois de umas cinco seguidas: leia só o das que passaram no corte ou ache a mesma vaga na página da empresa. Se ela quiser conectar a conta dela, pode. Diga uma vez que a conexão não é oficial, que o LinkedIn é contra robôs e que a escolha é dela. Com a conta conectada, leia poucas vagas por vez e não mande convite nem mensagem sem ela.
+**No LinkedIn, comece pela página pública, sem login.** Ele costuma barrar a leitura simples depois das primeiras vezes. Quando barrar, abra o mesmo endereço no navegador, na mesma hora, e leia a lista de lá: isso vale também para a busca de toda manhã. A lista mostra até 60 vagas de uma vez, e muitas não têm nada a ver com o cargo, então separe pelo título. O texto de cada vaga também abre, mas ele limita depois de umas cinco seguidas: leia só o das que passaram no corte ou ache a mesma vaga na página da empresa. Se ela quiser conectar a conta dela, pode. Diga uma vez que a conexão não é oficial, que o LinkedIn é contra robôs e que a escolha é dela. Com a conta conectada, leia poucas vagas por vez e não mande convite nem mensagem sem ela.
 
 **Se a página vier só com os filtros, sem as vagas,** o site abriu e a leitura é que falhou: baixe o mesmo endereço por código e tire a lista do HTML, ou abra no navegador. Acontece com InfoJobs e Sólides.
 
-**Se um site barrar,** use a leitura de sites protegidos da sua plataforma, se houver, ou vá para a porta 2. Não insista.
+**Se um site barrar,** abra o mesmo endereço no navegador antes de desistir dele. Se não abrir nem assim, vá para a porta 2 e diga à pessoa qual foi. Não insista mais que isso.
 
 ### Porta 2: o alerta no e-mail dela
 

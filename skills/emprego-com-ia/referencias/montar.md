@@ -43,9 +43,9 @@ O texto da rotina vale como o pedido dela. Escreva completo, com os sites pelo n
 
 > Procure as vagas novas de [nomes do cargo] em [cidades], nos sites infojobs.com.br, catho.com.br, gupy.io, solides.com.br, vagas.com.br, linkedin.com e [os outros que servem para ela], e nas páginas de carreiras de [empresas, com o endereço de cada uma]. O cargo e a cidade vão no endereço da busca. Leia também os alertas de vaga que chegaram no meu e-mail desde ontem.
 >
-> Siga o guia de emprego: guarde na tabela de vagas sem repetir, corte, desconfie, dê a nota e me mande as três ou quatro melhores, com o link. Diga quais sites não abriram. Se nenhuma vaga servir, diga isso. Termine com uma pergunta para completar a minha história. Não envie nada em meu nome.
+> Siga o guia de emprego: guarde na tabela de vagas sem repetir, corte, desconfie, dê a nota e me mande as três ou quatro melhores, com o link. Se o LinkedIn ou outro site não abrir na leitura, abra a mesma busca no navegador antes de desistir. Diga quais sites não abriram nem assim. Se nenhuma vaga servir, diga isso. Termine com uma pergunta só: se eu recusei três vagas pelo mesmo motivo nesta semana, pergunte se pode mudar esse critério; se não, pergunte algo que complete a minha história. Não envie nada em meu nome.
 
-Rode uma vez na hora. Se um site barrar, tire da rotina e troque pelo alerta no e-mail.
+Rode uma vez na hora. Se um site não abrir nem pelo navegador, tire da rotina e troque pelo alerta no e-mail.
 
 Na candidatura que começa sozinha depois do "quero", use o texto do anúncio guardado na tabela, sem abrir a página de novo. Ela só termina com o **currículo em PDF**, as duas listas (o que mudou e o que ficou de fora) e as respostas do formulário na conversa. Escreva isso no texto da rotina.
 
@@ -75,11 +75,11 @@ A conversa continua servindo para o que não cabe em botão: a entrevista do com
 
 ## Na Onihub
 
-- Crie o agente com Busca na web, Tabelas, Execução de código e Criar apps.
+- Crie o agente com Busca na web, Navegador, Tabelas, Execução de código e Criar apps. Sem o Navegador, o LinkedIn deixa de vir depois do primeiro dia, e ninguém preenche formulário.
 - **O guia entra pela importação de arquivos do Conhecimento** (`knowledge_import`), com o `emprego-com-ia.zip` que ela anexou: rode o ensaio e depois a gravação. A habilidade e as quatro partes entram inteiras e valendo. Não crie habilidade digitando o texto: demora, e a digitada pode ficar em revisão, sem a rotina ler.
 - Depois de criar o agente da procura, ligue a habilidade `emprego-com-ia` a ele e confira, em Habilidades, que ela está valendo.
 - Nas instruções do agente ponha só o que é desta pessoa: onde estão "Minha história" e "O que eu procuro", a tabela, o app, e a ordem de ler a habilidade antes de agir.
-- Deixe a rotina da manhã no nível Econômico.
+- Deixe a rotina da manhã no nível Econômico. Na lista de ações dela, já deixe o Navegador em Somente leitura para `www.linkedin.com`, `br.linkedin.com` e `br.indeed.com`. Sem isso, de manhã a rotina não pode abrir esses sites: só pede a autorização e segue sem eles.
 - Para o "quero", use a rotina que acorda quando a tabela muda.
 - No app, ligue o aviso de vaga nova para ela, com o título da vaga.
 - Para receber o aviso, ela instala a Onihub na tela de início do celular e liga as notificações.

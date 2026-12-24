@@ -108,4 +108,4 @@ Se nenhuma passou de 60, diga isso em duas linhas, com a que chegou mais perto e
 
 ## 5. Aprender com o "não"
 
-Grave o motivo de cada "não quero". Quando o mesmo motivo aparecer três vezes na semana, proponha uma mudança nos critérios e espere o OK: "Você recusou três por causa da distância. Baixo o limite de 60 para 40 minutos?". Nunca mude o critério calado.
+Grave o motivo de cada "não quero". Quando o mesmo motivo aparecer três vezes na semana, proponha uma mudança nos critérios e espere o OK: "Você recusou três por causa da distância. Baixo o limite de 60 para 40 minutos?". Confira isso toda manhã, na tabela, antes de escrever o aviso: nesse dia, a pergunta do fim é essa. Nunca mude o critério calado.
