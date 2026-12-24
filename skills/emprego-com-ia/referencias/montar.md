@@ -53,7 +53,7 @@ Na candidatura que começa sozinha depois do "quero", use o texto do anúncio gu
 
 Pensado para o celular, com três telas:
 
-- **Hoje:** as três ou quatro vagas, cada uma com nota, por que vale, o que falta, o alerta, se houver, e os botões "quero" e "não quero". O "não quero" pede o motivo com um toque: longe, salário, horário, não é isso, falta requisito, empresa, golpe.
+- **Hoje:** as três ou quatro vagas, cada uma com nota, por que vale, o que falta, o alerta, se houver, e os botões "quero" e "não quero". O "não quero" pede o motivo com um toque: longe, salário, horário, não é isso, falta requisito, empresa, golpe. Mostre só as do último aviso; as que ela não respondeu nos outros dias ficam atrás de um "ver as de antes", para a tela não virar uma pilha.
 - **Andamento:** o que foi enviado, em que pé está e o que vence primeiro.
 - **Meu jeito:** a ordem do que pesa mais. Ela muda a ordem, com setas ou arrastando, e as notas mudam na hora, por conta, sem gastar IA.
 
