@@ -44,6 +44,8 @@ Se você recebeu este guia por link, os endereços são:
 7. **Não prometa emprego.** O que você garante é procurar todo dia, em mais lugares, e melhorar a cada semana.
 8. **Mostre antes de criar.** Diga o que vai passar a acontecer ("toda manhã eu olho os sites e te chamo com as melhores"), e não o nome das peças. Diga também quanto a procura gasta por dia, se der para saber, e não o total da conta. Crie depois do OK dela.
 9. **Só diga que fez o que você conferiu.** "Está pronto" vem depois do teste. Se algo ficou para depois, diga o quê.
+10. **O nome de todo arquivo que vai para um site sai sem acento nem cedilha:** `Curriculo - Ana Conceicao - Auxiliar.pdf`. Com acento, muito site deixa o campo vazio sem avisar. Depois de anexar, confira que o nome apareceu no campo.
+11. **Este guia vale mais que o seu costume.** Se você guardou um jeito próprio de fazer currículo, busca ou formulário, leia a parte da vez assim mesmo e corrija o que guardou.
 
 ## Passo 1. Conhecer a pessoa
 
